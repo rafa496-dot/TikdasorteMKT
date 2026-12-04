@@ -1,0 +1,968 @@
+[
+ {
+  "concurso": 5962,
+  "data": "03/05/2025",
+  "bilhete": "004071",
+  "grupo": 18
+ },
+ {
+  "concurso": 5963,
+  "data": "07/05/2025",
+  "bilhete": "056984",
+  "grupo": 21
+ },
+ {
+  "concurso": 5964,
+  "data": "10/05/2025",
+  "bilhete": "084786",
+  "grupo": 22
+ },
+ {
+  "concurso": 5965,
+  "data": "14/05/2025",
+  "bilhete": "022331",
+  "grupo": 8
+ },
+ {
+  "concurso": 5966,
+  "data": "17/05/2025",
+  "bilhete": "021652",
+  "grupo": 13
+ },
+ {
+  "concurso": 5967,
+  "data": "21/05/2025",
+  "bilhete": "016002",
+  "grupo": 1
+ },
+ {
+  "concurso": 5968,
+  "data": "24/05/2025",
+  "bilhete": "023973",
+  "grupo": 19
+ },
+ {
+  "concurso": 5969,
+  "data": "28/05/2025",
+  "bilhete": "005836",
+  "grupo": 9
+ },
+ {
+  "concurso": 5970,
+  "data": "31/05/2025",
+  "bilhete": "009906",
+  "grupo": 2
+ },
+ {
+  "concurso": 5971,
+  "data": "04/06/2025",
+  "bilhete": "032119",
+  "grupo": 5
+ },
+ {
+  "concurso": 5972,
+  "data": "07/06/2025",
+  "bilhete": "053920",
+  "grupo": 5
+ },
+ {
+  "concurso": 5973,
+  "data": "11/06/2025",
+  "bilhete": "058062",
+  "grupo": 16
+ },
+ {
+  "concurso": 5974,
+  "data": "14/06/2025",
+  "bilhete": "046458",
+  "grupo": 15
+ },
+ {
+  "concurso": 5975,
+  "data": "18/06/2025",
+  "bilhete": "053681",
+  "grupo": 21
+ },
+ {
+  "concurso": 5976,
+  "data": "21/06/2025",
+  "bilhete": "017232",
+  "grupo": 8
+ },
+ {
+  "concurso": 5977,
+  "data": "25/06/2025",
+  "bilhete": "024947",
+  "grupo": 12
+ },
+ {
+  "concurso": 5978,
+  "data": "28/06/2025",
+  "bilhete": "059190",
+  "grupo": 23
+ },
+ {
+  "concurso": 5979,
+  "data": "02/07/2025",
+  "bilhete": "091955",
+  "grupo": 14
+ },
+ {
+  "concurso": 5980,
+  "data": "05/07/2025",
+  "bilhete": "053606",
+  "grupo": 2
+ },
+ {
+  "concurso": 5981,
+  "data": "09/07/2025",
+  "bilhete": "047741",
+  "grupo": 11
+ },
+ {
+  "concurso": 5982,
+  "data": "12/07/2025",
+  "bilhete": "041029",
+  "grupo": 8
+ },
+ {
+  "concurso": 5983,
+  "data": "16/07/2025",
+  "bilhete": "086347",
+  "grupo": 12
+ },
+ {
+  "concurso": 5984,
+  "data": "19/07/2025",
+  "bilhete": "067482",
+  "grupo": 21
+ },
+ {
+  "concurso": 5985,
+  "data": "23/07/2025",
+  "bilhete": "000478",
+  "grupo": 20
+ },
+ {
+  "concurso": 5986,
+  "data": "26/07/2025",
+  "bilhete": "086873",
+  "grupo": 19
+ },
+ {
+  "concurso": 5987,
+  "data": "30/07/2025",
+  "bilhete": "079220",
+  "grupo": 5
+ },
+ {
+  "concurso": 5988,
+  "data": "02/08/2025",
+  "bilhete": "012244",
+  "grupo": 11
+ },
+ {
+  "concurso": 5989,
+  "data": "06/08/2025",
+  "bilhete": "045122",
+  "grupo": 6
+ },
+ {
+  "concurso": 5990,
+  "data": "09/08/2025",
+  "bilhete": "067133",
+  "grupo": 9
+ },
+ {
+  "concurso": 5991,
+  "data": "13/08/2025",
+  "bilhete": "033582",
+  "grupo": 21
+ },
+ {
+  "concurso": 5992,
+  "data": "16/08/2025",
+  "bilhete": "044771",
+  "grupo": 18
+ },
+ {
+  "concurso": 5993,
+  "data": "20/08/2025",
+  "bilhete": "012023",
+  "grupo": 6
+ },
+ {
+  "concurso": 5994,
+  "data": "23/08/2025",
+  "bilhete": "015861",
+  "grupo": 16
+ },
+ {
+  "concurso": 5995,
+  "data": "27/08/2025",
+  "bilhete": "039932",
+  "grupo": 8
+ },
+ {
+  "concurso": 5996,
+  "data": "30/08/2025",
+  "bilhete": "079032",
+  "grupo": 8
+ },
+ {
+  "concurso": 5997,
+  "data": "03/09/2025",
+  "bilhete": "089211",
+  "grupo": 3
+ },
+ {
+  "concurso": 5998,
+  "data": "06/09/2025",
+  "bilhete": "056975",
+  "grupo": 19
+ },
+ {
+  "concurso": 5999,
+  "data": "10/09/2025",
+  "bilhete": "058613",
+  "grupo": 4
+ },
+ {
+  "concurso": 6000,
+  "data": "13/09/2025",
+  "bilhete": "048602",
+  "grupo": 1
+ },
+ {
+  "concurso": 6001,
+  "data": "17/09/2025",
+  "bilhete": "050309",
+  "grupo": 3
+ },
+ {
+  "concurso": 6002,
+  "data": "20/09/2025",
+  "bilhete": "014370",
+  "grupo": 18
+ },
+ {
+  "concurso": 6003,
+  "data": "24/09/2025",
+  "bilhete": "083401",
+  "grupo": 1
+ },
+ {
+  "concurso": 6004,
+  "data": "27/09/2025",
+  "bilhete": "032948",
+  "grupo": 12
+ },
+ {
+  "concurso": 6005,
+  "data": "01/10/2025",
+  "bilhete": "058167",
+  "grupo": 17
+ },
+ {
+  "concurso": 6006,
+  "data": "04/10/2025",
+  "bilhete": "021844",
+  "grupo": 11
+ },
+ {
+  "concurso": 6007,
+  "data": "08/10/2025",
+  "bilhete": "056121",
+  "grupo": 6
+ },
+ {
+  "concurso": 6008,
+  "data": "11/10/2025",
+  "bilhete": "035032",
+  "grupo": 8
+ },
+ {
+  "concurso": 6009,
+  "data": "15/10/2025",
+  "bilhete": "002733",
+  "grupo": 9
+ },
+ {
+  "concurso": 6010,
+  "data": "18/10/2025",
+  "bilhete": "076478",
+  "grupo": 20
+ },
+ {
+  "concurso": 6011,
+  "data": "22/10/2025",
+  "bilhete": "011299",
+  "grupo": 25
+ },
+ {
+  "concurso": 6012,
+  "data": "25/10/2025",
+  "bilhete": "021895",
+  "grupo": 24
+ },
+ {
+  "concurso": 6013,
+  "data": "29/10/2025",
+  "bilhete": "008871",
+  "grupo": 18
+ },
+ {
+  "concurso": 6014,
+  "data": "01/11/2025",
+  "bilhete": "022283",
+  "grupo": 21
+ },
+ {
+  "concurso": 6015,
+  "data": "05/11/2025",
+  "bilhete": "071987",
+  "grupo": 22
+ },
+ {
+  "concurso": 6016,
+  "data": "08/11/2025",
+  "bilhete": "011462",
+  "grupo": 16
+ },
+ {
+  "concurso": 6017,
+  "data": "12/11/2025",
+  "bilhete": "086412",
+  "grupo": 3
+ },
+ {
+  "concurso": 6018,
+  "data": "14/11/2025",
+  "bilhete": "050319",
+  "grupo": 5
+ },
+ {
+  "concurso": 6019,
+  "data": "19/11/2025",
+  "bilhete": "042441",
+  "grupo": 11
+ },
+ {
+  "concurso": 6020,
+  "data": "22/11/2025",
+  "bilhete": "004492",
+  "grupo": 23
+ },
+ {
+  "concurso": 6021,
+  "data": "26/11/2025",
+  "bilhete": "016064",
+  "grupo": 16
+ },
+ {
+  "concurso": 6022,
+  "data": "29/11/2025",
+  "bilhete": "046553",
+  "grupo": 14
+ },
+ {
+  "concurso": 6023,
+  "data": "03/12/2025",
+  "bilhete": "014165",
+  "grupo": 17
+ },
+ {
+  "concurso": 6024,
+  "data": "06/12/2025",
+  "bilhete": "067348",
+  "grupo": 12
+ },
+ {
+  "concurso": 6025,
+  "data": "10/12/2025",
+  "bilhete": "024385",
+  "grupo": 22
+ },
+ {
+  "concurso": 6026,
+  "data": "13/12/2025",
+  "bilhete": "093803",
+  "grupo": 1
+ },
+ {
+  "concurso": 6027,
+  "data": "17/12/2025",
+  "bilhete": "069015",
+  "grupo": 4
+ },
+ {
+  "concurso": 6028,
+  "data": "20/12/2025",
+  "bilhete": "006372",
+  "grupo": 18
+ },
+ {
+  "concurso": 6029,
+  "data": "27/12/2025",
+  "bilhete": "025022",
+  "grupo": 6
+ },
+ {
+  "concurso": 6030,
+  "data": "03/01/2026",
+  "bilhete": "042321",
+  "grupo": 6
+ },
+ {
+  "concurso": 6031,
+  "data": "07/01/2026",
+  "bilhete": "010160",
+  "grupo": 15
+ },
+ {
+  "concurso": 6032,
+  "data": "10/01/2026",
+  "bilhete": "023009",
+  "grupo": 3
+ },
+ {
+  "concurso": 6033,
+  "data": "14/01/2026",
+  "bilhete": "007027",
+  "grupo": 7
+ },
+ {
+  "concurso": 6034,
+  "data": "17/01/2026",
+  "bilhete": "094590",
+  "grupo": 23
+ },
+ {
+  "concurso": 6035,
+  "data": "21/01/2026",
+  "bilhete": "021350",
+  "grupo": 13
+ },
+ {
+  "concurso": 6036,
+  "data": "24/01/2026",
+  "bilhete": "013059",
+  "grupo": 15
+ },
+ {
+  "concurso": 6037,
+  "data": "28/01/2026",
+  "bilhete": "009593",
+  "grupo": 24
+ },
+ {
+  "concurso": 6038,
+  "data": "31/01/2026",
+  "bilhete": "035319",
+  "grupo": 5
+ },
+ {
+  "concurso": 6039,
+  "data": "04/02/2026",
+  "bilhete": "024287",
+  "grupo": 22
+ },
+ {
+  "concurso": 6040,
+  "data": "07/02/2026",
+  "bilhete": "001627",
+  "grupo": 7
+ },
+ {
+  "concurso": 6041,
+  "data": "11/02/2026",
+  "bilhete": "037337",
+  "grupo": 10
+ },
+ {
+  "concurso": 6042,
+  "data": "14/02/2026",
+  "bilhete": "094095",
+  "grupo": 24
+ },
+ {
+  "concurso": 6043,
+  "data": "21/02/2026",
+  "bilhete": "054522",
+  "grupo": 6
+ },
+ {
+  "concurso": 6044,
+  "data": "25/02/2026",
+  "bilhete": "026501",
+  "grupo": 1
+ },
+ {
+  "concurso": 6045,
+  "data": "28/02/2026",
+  "bilhete": "073198",
+  "grupo": 25
+ },
+ {
+  "concurso": 6046,
+  "data": "04/03/2026",
+  "bilhete": "022925",
+  "grupo": 7
+ },
+ {
+  "concurso": 6047,
+  "data": "07/03/2026",
+  "bilhete": "008317",
+  "grupo": 5
+ },
+ {
+  "concurso": 6048,
+  "data": "11/03/2026",
+  "bilhete": "057688",
+  "grupo": 22
+ },
+ {
+  "concurso": 6049,
+  "data": "14/03/2026",
+  "bilhete": "033683",
+  "grupo": 21
+ },
+ {
+  "concurso": 6050,
+  "data": "18/03/2026",
+  "bilhete": "034456",
+  "grupo": 14
+ },
+ {
+  "concurso": 6051,
+  "data": "21/03/2026",
+  "bilhete": "056449",
+  "grupo": 13
+ },
+ {
+  "concurso": 6052,
+  "data": "25/03/2026",
+  "bilhete": "026622",
+  "grupo": 6
+ },
+ {
+  "concurso": 6053,
+  "data": "28/03/2026",
+  "bilhete": "015352",
+  "grupo": 13
+ },
+ {
+  "concurso": 6054,
+  "data": "04/04/2026",
+  "bilhete": "019022",
+  "grupo": 6
+ },
+ {
+  "concurso": 6055,
+  "data": "08/04/2026",
+  "bilhete": "017282",
+  "grupo": 21
+ },
+ {
+  "concurso": 6056,
+  "data": "11/04/2026",
+  "bilhete": "067001",
+  "grupo": 1
+ },
+ {
+  "concurso": 6057,
+  "data": "15/04/2026",
+  "bilhete": "000225",
+  "grupo": 7
+ },
+ {
+  "concurso": 6058,
+  "data": "18/04/2026",
+  "bilhete": "083358",
+  "grupo": 15
+ },
+ {
+  "concurso": 6059,
+  "data": "22/04/2026",
+  "bilhete": "032917",
+  "grupo": 5
+ },
+ {
+  "concurso": 6060,
+  "data": "25/04/2026",
+  "bilhete": "076036",
+  "grupo": 9
+ },
+ {
+  "concurso": 6061,
+  "data": "29/04/2026",
+  "bilhete": "065393",
+  "grupo": 24
+ },
+ {
+  "concurso": 6062,
+  "data": "02/05/2026",
+  "bilhete": "048545",
+  "grupo": 12
+ },
+ {
+  "concurso": 6063,
+  "data": "06/05/2026",
+  "bilhete": "049318",
+  "grupo": 5
+ },
+ {
+  "concurso": 6064,
+  "data": "09/05/2026",
+  "bilhete": "055590",
+  "grupo": 23
+ },
+ {
+  "concurso": 6065,
+  "data": "13/05/2026",
+  "bilhete": "032995",
+  "grupo": 24
+ },
+ {
+  "concurso": 6066,
+  "data": "16/05/2026",
+  "bilhete": "008667",
+  "grupo": 17
+ },
+ {
+  "concurso": 6067,
+  "data": "20/05/2026",
+  "bilhete": "083207",
+  "grupo": 2
+ },
+ {
+  "concurso": 6068,
+  "data": "23/05/2026",
+  "bilhete": "016600",
+  "grupo": 25
+ },
+ {
+  "concurso": 6069,
+  "data": "27/05/2026",
+  "bilhete": "074090",
+  "grupo": 23
+ },
+ {
+  "concurso": 6070,
+  "data": "30/05/2026",
+  "bilhete": "017254",
+  "grupo": 14
+ },
+ {
+  "concurso": 6071,
+  "data": "03/06/2026",
+  "bilhete": "019140",
+  "grupo": 10
+ },
+ {
+  "concurso": 6072,
+  "data": "06/06/2026",
+  "bilhete": "022573",
+  "grupo": 19
+ },
+ {
+  "concurso": 6073,
+  "data": "10/06/2026",
+  "bilhete": "024807",
+  "grupo": 2
+ },
+ {
+  "concurso": 6074,
+  "data": "14/06/2026",
+  "bilhete": "000958",
+  "grupo": 15
+ },
+ {
+  "concurso": 6075,
+  "data": "17/06/2026",
+  "bilhete": "053952",
+  "grupo": 13
+ },
+ {
+  "concurso": 6076,
+  "data": "20/06/2026",
+  "bilhete": "050673",
+  "grupo": 19
+ },
+ {
+  "concurso": 6077,
+  "data": "25/06/2026",
+  "bilhete": "014291",
+  "grupo": 23
+ },
+ {
+  "concurso": 6078,
+  "data": "27/06/2026",
+  "bilhete": "006440",
+  "grupo": 10
+ },
+ {
+  "concurso": 6079,
+  "data": "01/07/2026",
+  "bilhete": "099107",
+  "grupo": 2
+ },
+ {
+  "concurso": 6080,
+  "data": "04/07/2026",
+  "bilhete": "080246",
+  "grupo": 12
+ },
+ {
+  "concurso": 6081,
+  "data": "08/07/2026",
+  "bilhete": "022268",
+  "grupo": 17
+ },
+ {
+  "concurso": 6082,
+  "data": "11/07/2026",
+  "bilhete": "095866",
+  "grupo": 17
+ },
+ {
+  "concurso": 6083,
+  "data": "15/07/2026",
+  "bilhete": "039184",
+  "grupo": 21
+ },
+ {
+  "concurso": 6084,
+  "data": "19/07/2026",
+  "bilhete": "017667",
+  "grupo": 17
+ },
+ {
+  "concurso": 6085,
+  "data": "22/07/2026",
+  "bilhete": "077889",
+  "grupo": 23
+ },
+ {
+  "concurso": 6086,
+  "data": "26/07/2026",
+  "bilhete": "048522",
+  "grupo": 6
+ },
+ {
+  "concurso": 6087,
+  "data": "29/07/2026",
+  "bilhete": "084621",
+  "grupo": 6
+ },
+ {
+  "concurso": 6088,
+  "data": "02/08/2026",
+  "bilhete": "043770",
+  "grupo": 18
+ },
+ {
+  "concurso": 6089,
+  "data": "05/08/2026",
+  "bilhete": "056952",
+  "grupo": 13
+ },
+ {
+  "concurso": 6090,
+  "data": "09/08/2026",
+  "bilhete": "016821",
+  "grupo": 6
+ },
+ {
+  "concurso": 6091,
+  "data": "12/08/2026",
+  "bilhete": "086997",
+  "grupo": 25
+ },
+ {
+  "concurso": 6092,
+  "data": "16/08/2026",
+  "bilhete": "052745",
+  "grupo": 12
+ },
+ {
+  "concurso": 6093,
+  "data": "19/08/2026",
+  "bilhete": "080574",
+  "grupo": 19
+ },
+ {
+  "concurso": 6094,
+  "data": "23/08/2026",
+  "bilhete": "013000",
+  "grupo": 25
+ },
+ {
+  "concurso": 6095,
+  "data": "26/08/2026",
+  "bilhete": "004574",
+  "grupo": 19
+ },
+ {
+  "concurso": 6096,
+  "data": "30/08/2026",
+  "bilhete": "008932",
+  "grupo": 8
+ },
+ {
+  "concurso": 6097,
+  "data": "02/09/2026",
+  "bilhete": "030921",
+  "grupo": 6
+ },
+ {
+  "concurso": 6098,
+  "data": "06/09/2026",
+  "bilhete": "048337",
+  "grupo": 10
+ },
+ {
+  "concurso": 6099,
+  "data": "09/09/2026",
+  "bilhete": "064423",
+  "grupo": 6
+ },
+ {
+  "concurso": 6100,
+  "data": "13/09/2026",
+  "bilhete": "070028",
+  "grupo": 7
+ },
+ {
+  "concurso": 6101,
+  "data": "16/09/2026",
+  "bilhete": "047125",
+  "grupo": 7
+ },
+ {
+  "concurso": 6102,
+  "data": "20/09/2026",
+  "bilhete": "083520",
+  "grupo": 5
+ },
+ {
+  "concurso": 6103,
+  "data": "23/09/2026",
+  "bilhete": "040292",
+  "grupo": 23
+ },
+ {
+  "concurso": 6104,
+  "data": "27/09/2026",
+  "bilhete": "059074",
+  "grupo": 19
+ },
+ {
+  "concurso": 6105,
+  "data": "30/09/2026",
+  "bilhete": "041092",
+  "grupo": 23
+ },
+ {
+  "concurso": 6106,
+  "data": "03/10/2026",
+  "bilhete": "017469",
+  "grupo": 18
+ },
+ {
+  "concurso": 6107,
+  "data": "07/10/2026",
+  "bilhete": "042050",
+  "grupo": 13
+ },
+ {
+  "concurso": 6108,
+  "data": "11/10/2026",
+  "bilhete": "069795",
+  "grupo": 24
+ },
+ {
+  "concurso": 6109,
+  "data": "14/10/2026",
+  "bilhete": "087637",
+  "grupo": 10
+ },
+ {
+  "concurso": 6110,
+  "data": "18/10/2026",
+  "bilhete": "046831",
+  "grupo": 8
+ },
+ {
+  "concurso": 6111,
+  "data": "21/10/2026",
+  "bilhete": "068003",
+  "grupo": 1
+ },
+ {
+  "concurso": 6112,
+  "data": "24/10/2026",
+  "bilhete": "064383",
+  "grupo": 21
+ },
+ {
+  "concurso": 6113,
+  "data": "28/10/2026",
+  "bilhete": "003296",
+  "grupo": 24
+ },
+ {
+  "concurso": 6114,
+  "data": "01/11/2026",
+  "bilhete": "056338",
+  "grupo": 10
+ },
+ {
+  "concurso": 6115,
+  "data": "04/11/2026",
+  "bilhete": "032588",
+  "grupo": 22
+ },
+ {
+  "concurso": 6116,
+  "data": "08/11/2026",
+  "bilhete": "068911",
+  "grupo": 3
+ },
+ {
+  "concurso": 6117,
+  "data": "11/11/2026",
+  "bilhete": "047376",
+  "grupo": 19
+ },
+ {
+  "concurso": 6118,
+  "data": "16/11/2026",
+  "bilhete": "062545",
+  "grupo": 12
+ },
+ {
+  "concurso": 6119,
+  "data": "22/11/2026",
+  "bilhete": "012071",
+  "grupo": 18
+ },
+ {
+  "concurso": 6120,
+  "data": "25/11/2026",
+  "bilhete": "081944",
+  "grupo": 11
+ },
+ {
+  "concurso": 6121,
+  "data": "29/11/2026",
+  "bilhete": "012204",
+  "grupo": 1
+ },
+ {
+  "concurso": 6122,
+  "data": "02/12/2026",
+  "bilhete": "059034",
+  "grupo": 9
+ }
+]
